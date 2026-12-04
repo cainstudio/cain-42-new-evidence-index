@@ -1,0 +1,181 @@
+{
+ "schema": "cain42.new-evidence.index.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "repos": [
+  {
+   "repo": "cain-42-name-evidence",
+   "contents": "name docket, scoped superorganism claim, ARC-AGI-2 0/120",
+   "url": "https://github.com/cainstudio/cain-42-name-evidence"
+  },
+  {
+   "repo": "cain-42-rtr-capacity-evidence",
+   "contents": "RTR-1..RTR-4: retention, capacity 256\u21922048, distillation, partitioning",
+   "url": "https://github.com/cainstudio/cain-42-rtr-capacity-evidence"
+  },
+  {
+   "repo": "cain-42-arc-evidence",
+   "contents": "real ARC-AGI-1/2 runs, ARC cycle 1 negative, CLADDER",
+   "url": "https://github.com/cainstudio/cain-42-arc-evidence"
+  },
+  {
+   "repo": "cain-42-humaneval-opus-4-6",
+   "contents": "HumanEval, Opus 4.6, 164/164 raw",
+   "url": "https://github.com/cainstudio/cain-42-humaneval-opus-4-6"
+  },
+  {
+   "repo": "cain-42-humaneval-sonnet-4-6",
+   "contents": "HumanEval, Sonnet 4.6, 162/164 raw, 1 verified governed fix",
+   "url": "https://github.com/cainstudio/cain-42-humaneval-sonnet-4-6"
+  },
+  {
+   "repo": "cain-42-humaneval-haiku-4-5",
+   "contents": "HumanEval, Haiku 4.5, credit-blocked partial (5 valid rows)",
+   "url": "https://github.com/cainstudio/cain-42-humaneval-haiku-4-5"
+  },
+  {
+   "repo": "cain-42-humaneval-smollm2-135m",
+   "contents": "HumanEval, SmolLM2-135M local, partial (11 rows, 2 raw, 0 fixes)",
+   "url": "https://github.com/cainstudio/cain-42-humaneval-smollm2-135m"
+  },
+  {
+   "repo": "cain-42-model-bench",
+   "contents": "combined HumanEval model bench",
+   "url": "https://github.com/cainstudio/cain-42-model-bench"
+  },
+  {
+   "repo": "cain-42-rsi-verifier-kits",
+   "contents": "clean-copy reproduction kits; 0 external attestations",
+   "url": "https://github.com/cainstudio/cain-42-rsi-verifier-kits"
+  },
+  {
+   "repo": "cain-42-rsi-negatives",
+   "contents": "FRD-1 plateau, E155, XLT-1, distillation, partitioning, ARC cycle 1",
+   "url": "https://github.com/cainstudio/cain-42-rsi-negatives"
+  },
+  {
+   "repo": "cain-42-ksr-rsi-evidence",
+   "contents": "KSR-11..KSR-34 sealed RSI records",
+   "url": "https://github.com/cainstudio/cain-42-ksr-rsi-evidence"
+  },
+  {
+   "repo": "cain-42-omega-seal-evidence",
+   "contents": "OMEGA seal and the sealed organism run",
+   "url": "https://github.com/cainstudio/cain-42-omega-seal-evidence"
+  },
+  {
+   "repo": "cain-42-governed-memory-evidence",
+   "contents": "one signed shared memory, durability, revocation, disclosure",
+   "url": "https://github.com/cainstudio/cain-42-governed-memory-evidence"
+  },
+  {
+   "repo": "cain-42-collective-intelligence-evidence",
+   "contents": "colonies, scaling, content boundary, loss, Byzantine retrieval",
+   "url": "https://github.com/cainstudio/cain-42-collective-intelligence-evidence"
+  },
+  {
+   "repo": "cain-42-pbft-governance-evidence",
+   "contents": "PBFT safety, QaaS anchoring, batched/cross-process anchoring, epochs",
+   "url": "https://github.com/cainstudio/cain-42-pbft-governance-evidence"
+  },
+  {
+   "repo": "cain-42-isolation-attestation-evidence",
+   "contents": "E110/E102 boundaries, kill switches, signed receipts",
+   "url": "https://github.com/cainstudio/cain-42-isolation-attestation-evidence"
+  },
+  {
+   "repo": "cain-42-agentic75-evidence",
+   "contents": "75 DELIVERABLE Agentic-75 SKUs with signed samples",
+   "url": "https://github.com/cainstudio/cain-42-agentic75-evidence"
+  },
+  {
+   "repo": "cain-42-evolution-evidence",
+   "contents": "E111..E124 sealed evolution records",
+   "url": "https://github.com/cainstudio/cain-42-evolution-evidence"
+  },
+  {
+   "repo": "cain-42-rsi-papers",
+   "contents": "technical papers, claim-evidence matrices, reproduction guides",
+   "url": "https://github.com/cainstudio/cain-42-rsi-papers"
+  },
+  {
+   "repo": "cain-42-trinity-audit",
+   "contents": "clean-copy FALSEWORK/KEYSTONE/PROOFLOOP audit of the new bundles",
+   "url": "https://github.com/cainstudio/cain-42-trinity-audit"
+  },
+  {
+   "repo": "cain-42-e300-349-evidence",
+   "contents": "sealed E300\u2013E349 (57 bundles; e331r withheld for a placeholder)",
+   "url": "https://github.com/cainstudio/cain-42-e300-349-evidence"
+  },
+  {
+   "repo": "cain-42-e350-399-evidence",
+   "contents": "sealed E350\u2013E399 (89 bundles)",
+   "url": "https://github.com/cainstudio/cain-42-e350-399-evidence"
+  },
+  {
+   "repo": "cain-42-e400-449-evidence",
+   "contents": "sealed E400\u2013E449 (81 bundles)",
+   "url": "https://github.com/cainstudio/cain-42-e400-449-evidence"
+  },
+  {
+   "repo": "cain-42-e450-499-evidence",
+   "contents": "sealed E450\u2013E499 (58 bundles)",
+   "url": "https://github.com/cainstudio/cain-42-e450-499-evidence"
+  },
+  {
+   "repo": "cain-42-e250-299-evidence",
+   "contents": "sealed E250\u2013E299 (46 bundles)",
+   "url": "https://github.com/cainstudio/cain-42-e250-299-evidence"
+  },
+  {
+   "repo": "cain-42-e200-249-evidence",
+   "contents": "sealed E200\u2013E249 (26 bundles; 3 withheld for placeholders)",
+   "url": "https://github.com/cainstudio/cain-42-e200-249-evidence"
+  },
+  {
+   "repo": "cain-42-rsi-evidence-inventory",
+   "contents": "718 sealed, 7 denied, 417 unsealed listed; group sizes",
+   "url": "https://github.com/cainstudio/cain-42-rsi-evidence-inventory"
+  },
+  {
+   "repo": "cain-42-e100-149-evidence",
+   "contents": "sealed E100\u2013E149 (11)",
+   "url": "https://github.com/cainstudio/cain-42-e100-149-evidence"
+  },
+  {
+   "repo": "cain-42-e150-174-evidence",
+   "contents": "sealed E150\u2013E174 (24)",
+   "url": "https://github.com/cainstudio/cain-42-e150-174-evidence"
+  },
+  {
+   "repo": "cain-42-e175-199-evidence",
+   "contents": "sealed E175\u2013E199 (13)",
+   "url": "https://github.com/cainstudio/cain-42-e175-199-evidence"
+  },
+  {
+   "repo": "cain-42-ksr-remainder-evidence",
+   "contents": "KSR sealed records not in the first KSR repo (21)",
+   "url": "https://github.com/cainstudio/cain-42-ksr-remainder-evidence"
+  },
+  {
+   "repo": "cain-42-e500-549-evidence",
+   "contents": "sealed E500+ (1)",
+   "url": "https://github.com/cainstudio/cain-42-e500-549-evidence"
+  },
+  {
+   "repo": "cain-42-memory-rsi-evidence",
+   "contents": "memory/RSI sealed studies: QMR, SMF, PRSI, FMR, CMJ, TSM, RMJ, OMR, MLR, MVC, GMR, AMR, XFR, CDM, CGO, CSG, CGA, SIB, HDO (15)",
+   "url": "https://github.com/cainstudio/cain-42-memory-rsi-evidence"
+  },
+  {
+   "repo": "cain-42-algorithmic-rsi-evidence",
+   "contents": "algorithmic RSI: SIA, RSD, CSP, DG7, XLT, OEC, COV, SEL, MEC, CIC, IFI, LEX, HPX (36)",
+   "url": "https://github.com/cainstudio/cain-42-algorithmic-rsi-evidence"
+  },
+  {
+   "repo": "cain-42-experiment-evidence",
+   "contents": "experiment/governance: EXS, EVD, IMB, MAN, DST, REG, EBL, CFS, TSE, CBA, TRB, RFL, PCG, VWT, VBI, PRI, PVR, CEV, RVP, SAP, RHV, TRG, TCT (27; real-precision-repair withheld)",
+   "url": "https://github.com/cainstudio/cain-42-experiment-evidence"
+  }
+ ]
+}
